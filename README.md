@@ -1,5 +1,5 @@
 # PhysicsBox
-Compose Multiplatform physics-enabled layout powered by [boks2d](https://github.com/joaomcl/boks2d). Simply add composables, enable physics, and watch them fall! The Compose equivalent of [PhysicsLayout](https://github.com/Jawnnypoo/PhysicsLayout).
+Compose Multiplatform physics-enabled layout powered by [boks2d](https://github.com/Commit451/boks2d). Simply add composables, enable physics, and watch them fall! The Compose equivalent of [PhysicsLayout](https://github.com/Jawnnypoo/PhysicsLayout).
 
 [![Maven Central](https://img.shields.io/maven-central/v/com.jawnnypoo/physicsbox)](https://central.sonatype.com/artifact/com.jawnnypoo/physicsbox)
 
