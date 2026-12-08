@@ -45,7 +45,7 @@ kotlin {
 
             implementation(libs.composeUi)
             implementation(libs.composeFoundation)
-            implementation(compose.material3)
+            implementation(libs.composeMaterial3)
         }
 
         jvmMain.dependencies {
