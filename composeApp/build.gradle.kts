@@ -11,7 +11,11 @@ plugins {
 kotlin {
     android {
         namespace = "com.jawnnypoo.physicsbox.sample"
-        compileSdk = 36
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
         minSdk = 24
 
         compilerOptions {
