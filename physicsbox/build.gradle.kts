@@ -16,8 +16,12 @@ version = findProperty("VERSION_NAME") as String
 kotlin {
     android {
         namespace = "com.jawnnypoo.physicsbox"
-        compileSdk = 36
-        minSdk = 21
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
+        minSdk = 24
 
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_21)
